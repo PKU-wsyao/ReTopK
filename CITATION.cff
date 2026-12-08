@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "If you use ReTopK, please cite the accompanying paper."
+title: ReTopK
+type: software
+license: MIT
+repository-code: https://github.com/PKU-wsyao/ReTopK
+version: "0.1.0"
+authors:
+  - name: ReTopK authors
+preferred-citation:
+  type: conference-paper
+  title: "Recall Before You Rank: Similarity-Guided Top-K Reuse for Efficient Long-Context Attention"
+  authors:
+    - family-names: Yao
+      given-names: Wenshuai
+    - family-names: Zhou
+      given-names: Wenyong
+    - family-names: Shao
+      given-names: Hanyong
+    - family-names: Chen
+      given-names: Yizhe
+    - family-names: Ning
+      given-names: Zhiyuan
+    - family-names: Feng
+      given-names: Yuannuo
+    - family-names: Huang
+      given-names: Ru
+    - family-names: Tang
+      given-names: Kechao
+  collection-title: Proceedings of the AAAI Conference on Artificial Intelligence
+  status: in-press
+  year: 2027
+  url: https://arxiv.org/abs/2607.27692

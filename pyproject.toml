@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=77.0.3"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "retopk"
+version = "0.1.0"
+description = "Similarity-guided Top-K support reuse for causal language models"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.10"
+dependencies = ["torch>=2.5"]
+
+[project.urls]
+Repository = "https://github.com/PKU-wsyao/ReTopK"
+Paper = "https://arxiv.org/abs/2607.27692"
+
+[project.optional-dependencies]
+hf = ["transformers>=5.9,<5.10", "accelerate>=1,<2"]
+cuda = ["triton>=3.1; platform_system == 'Linux'"]
+
+[project.scripts]
+retopk-generate = "retopk.cli:main"
+
+[tool.setuptools]
+packages = ["retopk"]

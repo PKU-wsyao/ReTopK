@@ -1,0 +1,8 @@
+{
+  "top_k": 512,
+  "cache_size": 32,
+  "reuse_count": 4,
+  "recent_window": 32,
+  "similarity_threshold": 0.85,
+  "refresh_interval": 128
+}

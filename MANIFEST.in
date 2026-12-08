@@ -1,0 +1,4 @@
+include CITATION.cff requirements.txt
+recursive-include docs *.md *.png
+recursive-include configs *.json
+recursive-include scripts *.py
